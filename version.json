@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
-  "apk_url": "https://github.com/151hujkl/ashare-watch-update/releases/download/v2.0/asharewatch-2.0-debug.apk",
-  "notes": "首个正式版"
+  "version": "2.2",
+  "apk_url": "https://github.com/151hujkl/ashare-watch-update/releases/download/v2.2/asharewatch-2.2-debug.apk",
+  "notes": "买卖点信号引擎(MACD/均线/RSI/新高低/放量)+7x24快讯情绪温度+中文字体修复"
 }
